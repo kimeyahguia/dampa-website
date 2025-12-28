@@ -1,0 +1,5 @@
+Options +FollowSymLinks
+RewriteEngine On
+
+# Make Apache load landing_page.php instead of index.php
+DirectoryIndex landing_page.php index.php
